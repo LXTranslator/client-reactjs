@@ -41,3 +41,9 @@ Baseline: 309 tests in 19 files, all passing, and a clean type check.
 and `ApiError` moved to `src/lib/http.ts`. `src/lib/sessionStore.ts` holds the guarded
 `sessionStorage` read and write that the token and `AuthContext` each had a copy of.
 Pages and tests import from `apiClient.ts` as before.
+
+### Task 3, refactor/credential-list
+
+The rows of the credential chain moved from `src/pages/NamespaceAiSettingsPage.tsx` to
+`src/components/account/CredentialList.tsx`, with the same markup. The page keeps loading,
+the requests and the form.

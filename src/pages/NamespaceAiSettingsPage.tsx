@@ -1,5 +1,6 @@
 import { useState, type ChangeEvent, type FormEvent } from 'react';
 import { Link } from 'react-router';
+import { CredentialList } from '../components/account/CredentialList.tsx';
 import { useNamespace } from '../components/routing/NamespaceRoute.tsx';
 import { paths } from '../lib/paths.ts';
 import { api, type ApiError } from '../lib/apiClient.ts';
@@ -334,83 +335,12 @@ export function NamespaceAiSettingsPage() {
             </p>
           </EmptyState>
         ) : (
-          <div className="keylist">
-            {keys.map((key, index) => (
-              <div className="keylist__item" key={key.id}>
-                <span className="keylist__order" aria-hidden="true">
-                  {index + 1}
-                </span>
-
-                <div className="keylist__body">
-                  <div className="keylist__label">
-                    {key.label || 'Unlabelled credential'}{' '}
-                    <span className="mono muted">{key.masked_key}</span>
-                    {key.is_active ? null : (
-                      <span className="badge" style={{ marginLeft: '0.4rem' }}>
-                        disabled
-                      </span>
-                    )}
-                  </div>
-                  <div className="keylist__meta">
-                    <span className="mono">{key.provider}</span> · chat{' '}
-                    <span className="mono">{key.chat_model}</span>
-                    {key.embedding_model ? (
-                      <>
-                        {' '}
-                        · embeddings <span className="mono">{key.embedding_model}</span>
-                      </>
-                    ) : null}
-                  </div>
-                  <div className="keylist__meta">
-                    {key.last_error_at ? (
-                      <span className="field__error">
-                        Last failure: {key.last_error_reason}
-                      </span>
-                    ) : key.last_used_at ? (
-                      <>Last used {new Date(key.last_used_at).toLocaleString()}</>
-                    ) : (
-                      'Not used yet'
-                    )}
-                  </div>
-                </div>
-
-                <div className="keylist__actions">
-                  <button
-                    type="button"
-                    className="btn btn--small"
-                    onClick={() => handleMove(index, -1)}
-                    disabled={index === 0}
-                    aria-label={`Move ${key.label || 'credential'} up in priority`}
-                  >
-                    ↑
-                  </button>
-                  <button
-                    type="button"
-                    className="btn btn--small"
-                    onClick={() => handleMove(index, 1)}
-                    disabled={index === keys.length - 1}
-                    aria-label={`Move ${key.label || 'credential'} down in priority`}
-                  >
-                    ↓
-                  </button>
-                  <button
-                    type="button"
-                    className="btn btn--small"
-                    onClick={() => handleToggleActive(key)}
-                  >
-                    {key.is_active ? 'Disable' : 'Enable'}
-                  </button>
-                  <button
-                    type="button"
-                    className="btn btn--small btn--danger"
-                    onClick={() => handleRemove(key)}
-                  >
-                    Remove
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
+          <CredentialList
+            keys={keys}
+            onMove={handleMove}
+            onToggleActive={handleToggleActive}
+            onRemove={handleRemove}
+          />
         )}
 
         {keys.length > 0 && !hasEmbeddingModel ? (
