@@ -4,8 +4,8 @@ import react from '@vitejs/plugin-react';
 /**
  * Vite configuration.
  *
- * The dev server proxies `/api` to the Express backend so the browser sees a
- * single origin during development. That keeps cross origin rules out of the
+ * The dev server proxies `/api` to the backend so the browser sees a single
+ * origin during development. That keeps cross origin rules out of the
  * development path entirely; production deploys the built assets behind a
  * reverse proxy that does the same thing.
  */

@@ -14,7 +14,7 @@ the rules live in [[repository]].
 ## What this repository is
 
 `lxtranslator_client`, the React single page application for LXTranslator. It talks to
-`LXTranslator/server-expressjs` over HTTP and holds no server logic of its own. Node.js
+`LXTranslator/server-axum` over HTTP and holds no server logic of its own. Node.js
 20 or newer, strict TypeScript, ES modules, Vite, React Router, Vitest.
 
 ## Commands

@@ -9,7 +9,7 @@ updated: 2026-12-23
 
 ## In Flight
 
-- Release 0.18.1: merging pull request #51 and tagging `v0.18.1` wait for the owner. See [[2026-12-23-code-structure]].
+- Release 0.18.1: merged. The owner still has to create the tag `v0.18.1` on `12b139d`.
 
 ## Undecided
 
