@@ -1,13 +1,15 @@
 ---
-name: secure-file-upload
+name: Secure File Upload
 description: Client side upload checks in the LXTranslator client, and their limits.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Secure File Upload
 
 ## What the client checks
 
-`validateTranslationFile` in `src/lib/validation.js`, before anything is sent:
+`validateTranslationFile` in `src/lib/validation.ts`, before anything is sent:
 
 | Check | Reason |
 |---|---|

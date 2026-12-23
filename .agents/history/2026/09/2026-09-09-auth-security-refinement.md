@@ -1,6 +1,8 @@
 ---
-name: memory-task-auth-security-refinement
+name: Task Record — auth-security-refinement
 description: Task record for the client half of adding alternative sign in, a second factor, account linking, policy pages and upload validation.
+tags: [agents/history]
+date: 2026-09-09
 ---
 
 # Task Record — auth-security-refinement

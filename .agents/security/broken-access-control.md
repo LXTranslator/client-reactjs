@@ -1,6 +1,8 @@
 ---
-name: broken-access-control
+name: Broken Access Control
 description: Why client side guards are presentation and never authorization.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Broken Access Control

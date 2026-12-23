@@ -1,6 +1,8 @@
 ---
-name: supply-chain
+name: Software Supply Chain
 description: Dependency policy for a browser bundle, where every dependency ships to the user.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Software Supply Chain

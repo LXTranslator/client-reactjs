@@ -1,6 +1,8 @@
 ---
-name: security-misconfiguration
+name: Security Misconfiguration
 description: Build output and serving configuration for the LXTranslator client.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Security Misconfiguration

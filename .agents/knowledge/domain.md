@@ -1,6 +1,8 @@
 ---
-name: product-domain
+name: Product Domain and Interface Conventions
 description: Concepts, routing model and conventions an agent must understand before changing the LXTranslator client.
+tags: [agents/domain, area/product]
+updated: 2026-12-23
 ---
 
 # Product Domain and Interface Conventions
@@ -77,15 +79,15 @@ A handful of paths belong to no namespace and are matched before it:
 
 Three rules follow, and breaking any of them is a defect:
 
-1. **Build links with `src/lib/paths.js`.** Never assemble a path inline. A
+1. **Build links with `src/lib/paths.ts`.** Never assemble a path inline. A
    namespace now appears in nearly every URL, and one wrong segment sends a
    visitor into a namespace that is not theirs.
 2. **Read the namespace with `useNamespace()`**, from
-   `components/routing/NamespaceRoute.jsx`. It resolves once for every nested
+   `components/routing/NamespaceRoute.tsx`. It resolves once for every nested
    route, so a page never repeats the lookup and the result is never null.
 3. **A new fixed first segment must be reserved.** Add it to
-   `RESERVED_SEGMENTS` in `paths.js` *and* to the server's
-   `core/reservedIdentifiers.js`, or an account with that name becomes
+   `RESERVED_SEGMENTS` in `paths.ts` *and* to the server's
+   `core/reservedIdentifiers.ts`, or an account with that name becomes
    unreachable. The two lists are the same list.
 
 Project identifiers are integers from one shared table, so they are unique on
@@ -137,7 +139,7 @@ English source changed, so the editor says so when one is selected.
 
 ## Languages
 
-The catalogue in `src/lib/locales.js` holds 143 locales, and codes are not all
+The catalogue in `src/lib/locales.ts` holds 143 locales, and codes are not all
 two letters: Bavarian is `bar`, Low German `nds_de`, Malay in Jawi script
 `zlm_arab`. Anything matching `LOCALE_CODE_PATTERN` is valid whether or not the
 catalogue lists it, because the server validates shape rather than membership.
@@ -201,7 +203,7 @@ server sends them with the reply rather than storing them on the exchange.
 
 ## Interface conventions
 
-**Forms.** Validate on submit with helpers from `src/lib/validation.js`. Clear a
+**Forms.** Validate on submit with helpers from `src/lib/validation.ts`. Clear a
 field's error as soon as the user edits it. Give every field a placeholder from
 `PLACEHOLDERS`. Map `error.fieldErrors` back onto fields after a server
 rejection.

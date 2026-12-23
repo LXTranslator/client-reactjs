@@ -1,13 +1,15 @@
 ---
-name: authentication-failures
+name: Authentication Failures
 description: Session token storage and handling in the LXTranslator client.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Authentication Failures
 
 ## Where the token lives
 
-`sessionStorage`, plus a module level variable in `src/lib/apiClient.js`.
+`sessionStorage`, plus a module level variable in `src/lib/apiClient.ts`.
 
 **Signing out must call `POST /auth/logout`.** Clearing the token here only
 makes this browser forget it; the session stays live on the server until it
@@ -53,5 +55,5 @@ machine. Local storage would persist it indefinitely across restarts.
 
 ## When adding an authenticated call
 
-Add an endpoint helper to `src/lib/apiClient.js`. It inherits token attachment
+Add an endpoint helper to `src/lib/apiClient.ts`. It inherits token attachment
 and the 401 handling automatically. Never bypass it with `fetch`.

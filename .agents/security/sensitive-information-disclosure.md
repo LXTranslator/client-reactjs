@@ -1,6 +1,8 @@
 ---
-name: sensitive-information-disclosure
+name: Sensitive Information Disclosure
 description: What must never be rendered, logged or persisted by the LXTranslator client.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Sensitive Information Disclosure
