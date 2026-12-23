@@ -9,7 +9,7 @@ updated: 2026-12-23
 
 ## Snapshot
 
-`lxtranslator_client`, version 0.18.0, proprietary. Node.js 20 or newer, strict TypeScript, React 19, React Router 8, Vite 8, Vitest with
+`lxtranslator_client`, version 0.18.1, proprietary. Node.js 20 or newer, strict TypeScript, React 19, React Router 8, Vite 8, Vitest with
 Testing Library. Served by nginx from a multi stage image.
 
 ## Capabilities
