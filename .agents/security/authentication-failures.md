@@ -9,7 +9,7 @@ updated: 2026-12-23
 
 ## Where the token lives
 
-`sessionStorage`, plus a module level variable in `src/lib/apiClient.ts`.
+`sessionStorage`, plus a module level variable in `src/lib/http.ts`.
 
 **Signing out must call `POST /auth/logout`.** Clearing the token here only
 makes this browser forget it; the session stays live on the server until it

@@ -34,3 +34,10 @@ Baseline: 309 tests in 19 files, all passing, and a clean type check.
 - Removed the index files and the connector instructions from `AGENTS.md`.
 - Added the repository skills, moving their steps out of `rules/repository.md`.
 - Corrected source paths that still ended in `.js` or `.jsx`.
+
+### Task 2, refactor/api-transport
+
+`src/lib/apiClient.ts` kept one helper per endpoint. Building a request, the session token,
+and `ApiError` moved to `src/lib/http.ts`. `src/lib/sessionStore.ts` holds the guarded
+`sessionStorage` read and write that the token and `AuthContext` each had a copy of.
+Pages and tests import from `apiClient.ts` as before.

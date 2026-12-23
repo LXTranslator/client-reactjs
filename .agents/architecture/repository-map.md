@@ -40,7 +40,7 @@ backend running on port 4000; the backend itself needs no configuration.
 |---|---|
 | `src/main.tsx` | Entry point. Mounts React, the router and the session provider, and imports the style layers in order. |
 | `src/App.tsx` | The route table — public, protected and fallback routes. |
-| `src/lib/` | Framework free helpers. `apiClient.ts` is the only place that talks HTTP; `types.ts` holds the shapes the API sends and accepts. |
+| `src/lib/` | Framework free helpers. `apiClient.ts` holds one helper per endpoint, `http.ts` is the only place that talks HTTP, `sessionStore.ts` reads and writes `sessionStorage`; `types.ts` holds the shapes the API sends and accepts. |
 | `src/context/` | `AuthContext.tsx` — session, namespace list, active namespace. |
 | `src/hooks/` | Reusable hooks: `useLoader` for every server read, `useForm` for every form, and the debounced availability probe. |
 | `src/components/` | `layout/`, `routing/`, `editor/`, `chat/`, `account/`, `project/`, `ui/`. |

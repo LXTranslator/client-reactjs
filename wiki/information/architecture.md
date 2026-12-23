@@ -15,7 +15,7 @@ main.tsx
                           └── page components
                                 └── ui components
 
-every network call ──> src/lib/apiClient.ts ──> /api/v1
+every network call ──> src/lib/apiClient.ts ──> src/lib/http.ts ──> /api/v1
 ```
 
 No component calls `fetch` directly. Routing token attachment, envelope
