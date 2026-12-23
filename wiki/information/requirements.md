@@ -3,7 +3,7 @@
 ## Scope
 
 The browser interface for LXTranslator. It consumes the API provided by
-`server-expressjs` and holds no data of its own beyond the current session.
+`server-axum` and holds no data of its own beyond the current session.
 
 ## Functional requirements
 

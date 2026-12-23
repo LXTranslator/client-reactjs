@@ -4,7 +4,7 @@
 
 * Node.js 20 or newer.
 * npm, which ships with Node.
-* The backend, `LXTranslator/server-expressjs`, running locally if you want the
+* The backend, `LXTranslator/server-axum`, running locally if you want the
   application to do anything beyond render. It needs no configuration of its own.
 
 ## First run
@@ -19,9 +19,11 @@ The dev server listens on `http://localhost:5173` and proxies `/api` to
 enter the development path. Start the backend alongside it:
 
 ```bash
-# in a clone of server-expressjs
-npm install && npm start
+# in a clone of server-axum
+cargo run
 ```
+
+The backend needs Rust 1.95 or newer and a C compiler.
 
 No configuration is required for either side. If your backend listens somewhere else, set
 `VITE_API_PROXY_TARGET` — see [`env.md`](env.md).
