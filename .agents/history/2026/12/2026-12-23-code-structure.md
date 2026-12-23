@@ -16,10 +16,10 @@ storage access once. No behaviour, route or dependency changes.
 
 | # | Title | Branch | PR |
 |---|---|---|---|
-| 1 | Agent docs layout and repository skills | `docs/agent-memory` | |
-| 2 | Split transport and session storage out of `apiClient.ts` | `refactor/api-transport` | |
-| 3 | Move the credential list out of the AI settings page | `refactor/credential-list` | |
-| 4 | Release | `release/0.18.1` | |
+| 1 | Agent docs layout and repository skills | `docs/agent-memory` | #48 |
+| 2 | Split transport and session storage out of `apiClient.ts` | `refactor/api-transport` | #49 |
+| 3 | Move the credential list out of the AI settings page | `refactor/credential-list` | #50 |
+| 4 | Release | `release/0.18.1` | #51 |
 
 Task 1 branches from `master` and each later task from the one before it.
 
@@ -47,3 +47,9 @@ Pages and tests import from `apiClient.ts` as before.
 The rows of the credential chain moved from `src/pages/NamespaceAiSettingsPage.tsx` to
 `src/components/account/CredentialList.tsx`, with the same markup. The page keeps loading,
 the requests and the form.
+
+### Task 4, release/0.18.1
+
+Version 0.18.1 in `package.json` and `package-lock.json`, and
+`wiki/logs/0/18/1/CHANGELOG.md`. A patch, because nothing a visitor or a deployment sees
+changed. The tag waits for the owner.
