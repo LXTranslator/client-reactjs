@@ -16,7 +16,7 @@ cookie without the attacker ever reading it.
 
 This application issues **no cookie**. The session token is held in session
 storage and attached explicitly as an `Authorization` header by
-`src/lib/apiClient.ts`. A cross site page cannot read that storage, and cannot
+`src/lib/http.ts`. A cross site page cannot read that storage, and cannot
 make the browser attach the header on its behalf. There is no ambient authority
 to abuse, so there is nothing for a CSRF token to protect.
 

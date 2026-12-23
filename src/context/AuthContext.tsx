@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from 'react';
 import { api, setAuthToken, getAuthToken, ApiError } from '../lib/apiClient.ts';
+import { readStored, writeStored } from '../lib/sessionStore.ts';
 import type { Account, JsonBody, LoginResult, Namespace, SessionGrant } from '../lib/types.ts';
 
 /**
@@ -50,35 +51,6 @@ const AuthContext = createContext<AuthContextValue | null>(null);
 
 /** Remembers the landing namespace across reloads within the same tab. */
 const LANDING_NAMESPACE_KEY = 'lxtranslator_active_namespace';
-
-/**
- * Reads a value from session storage, tolerating storage being unavailable.
- *
- * @param key Storage key.
- * @returns Stored value, or null.
- */
-function readStored(key: string): string | null {
-  try {
-    return window.sessionStorage.getItem(key);
-  } catch {
-    return null;
-  }
-}
-
-/**
- * Writes a value to session storage, tolerating storage being unavailable.
- *
- * @param key Storage key.
- * @param value Value, or null to remove it.
- */
-function writeStored(key: string, value: string | null): void {
-  try {
-    if (value === null) window.sessionStorage.removeItem(key);
-    else window.sessionStorage.setItem(key, value);
-  } catch {
-    // Storage is a convenience here; the value is also held in React state.
-  }
-}
 
 /**
  * Provides session state to the tree.

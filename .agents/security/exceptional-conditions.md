@@ -9,7 +9,7 @@ updated: 2026-12-23
 
 ## The shape
 
-Every failure arrives as an `ApiError` from `src/lib/apiClient.ts`, carrying a
+Every failure arrives as an `ApiError` from `src/lib/http.ts`, carrying a
 status, a stable code, a client safe message and any field level detail. Even a
 network failure becomes one, with status `0` and code `NETWORK_ERROR`, so a page
 never has to distinguish a transport failure from an API failure.

@@ -16,7 +16,7 @@ Reach for these before writing the same thing again in a page:
 * `useForm(initialValues, { onEdit })` in `src/hooks/` for a form: `handleChange(field)`
   clears that field's error, and `submit(validators, action)` maps a server rejection's
   `fieldErrors` back onto the fields.
-* `endpoint` and `withQuery` in `src/lib/apiClient.ts` for a new API helper. The tag
+* `endpoint` and `withQuery` in `src/lib/http.ts` for a new API helper. The tag
   encodes every interpolated value as one path segment.
 * The private `Field` shell in `src/components/ui/FormField.tsx` for a new form control.
 * A new page is one route in `src/App.tsx` plus one `page('NamePage')` line, and the file
