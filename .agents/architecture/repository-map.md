@@ -1,23 +1,21 @@
 ---
-name: agent-wiki-context-repository-map
+name: Repository Map — client-reactjs
 description: Orientation for an agent working in client-reactjs — what lives where, the commands, entry points, generated paths and known gotchas.
+tags: [agents/domain, area/architecture]
+updated: 2026-12-23
 ---
 
 # Repository Map — client-reactjs
 
 Read this before touching anything. It says where things are and how to run them. The
 underlying facts about the product live in `wiki/` and are linked rather than repeated;
-the rules live in [`../../rules/repository.md`](../../rules/repository.md).
+the rules live in [[repository]].
 
 ## What this repository is
 
 `lxtranslator_client`, the React single page application for LXTranslator. It talks to
 `LXTranslator/server-expressjs` over HTTP and holds no server logic of its own. Node.js
 20 or newer, strict TypeScript, ES modules, Vite, React Router, Vitest.
-
-The shared instruction set is **not** in this repository. It resolves through the
-`lxagents-agents-base` MCP connector — see the bootstrap block in
-[`../../../AGENTS.md`](../../../AGENTS.md).
 
 ## Commands
 
@@ -60,12 +58,12 @@ backend running on port 4000; the backend itself needs no configuration.
 
 ## Entry points for a change
 
-* **A new route** — `src/pages/<Name>Page.tsx`, registered in `src/App.tsx`. The
-  procedure is in [`../../rules/repository.md`](../../rules/repository.md).
+* **A new route** — `src/pages/<Name>Page.tsx`, registered in `src/App.tsx`. Follow
+  [Add a Page](../skills/add-page/SKILL.md).
 * **A new server call** — an endpoint helper in `src/lib/apiClient.ts`. Never `fetch`
   from a component.
 * **A visual change** — tokens first. The specification is
-  [`../../../wiki/information/design-system.md`](../../../wiki/information/design-system.md).
+  [`../../wiki/information/design-system.md`](../../wiki/information/design-system.md).
 
 ## Gotchas
 

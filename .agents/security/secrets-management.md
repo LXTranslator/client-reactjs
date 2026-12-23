@@ -1,6 +1,8 @@
 ---
-name: secrets-management
+name: Secrets Management
 description: Why no secret can exist in a browser bundle, and what to do instead.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Secrets Management

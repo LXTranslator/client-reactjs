@@ -1,6 +1,8 @@
 ---
-name: memory-task-code-reduction
+name: Task Record — code-reduction
 description: Task record for reducing and reorganizing the client code — shared hooks and primitives, route splitting, two broken links, and unused styles.
+tags: [agents/history]
+date: 2026-10-12
 ---
 
 # Task Record — code-reduction

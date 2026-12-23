@@ -1,6 +1,8 @@
 ---
-name: xss
+name: Cross Site Scripting Prevention
 description: Keep attacker controlled content out of the DOM as markup in the LXTranslator client.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Cross Site Scripting Prevention

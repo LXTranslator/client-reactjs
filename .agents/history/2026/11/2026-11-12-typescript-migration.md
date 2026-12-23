@@ -1,6 +1,8 @@
 ---
-name: memory-task-typescript-migration
+name: Task Record — typescript-migration
 description: Task record for moving the client from JavaScript to strict TypeScript — dependencies, compiler configuration, the source and test conversion, and the release.
+tags: [agents/history]
+date: 2026-11-12
 ---
 
 # Task Record — typescript-migration

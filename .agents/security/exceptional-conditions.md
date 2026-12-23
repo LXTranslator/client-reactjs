@@ -1,13 +1,15 @@
 ---
-name: exceptional-conditions
+name: Mishandling of Exceptional Conditions
 description: Render failures usefully without inventing detail the server withheld.
+tags: [agents/domain, area/security]
+updated: 2026-12-23
 ---
 
 # Mishandling of Exceptional Conditions
 
 ## The shape
 
-Every failure arrives as an `ApiError` from `src/lib/apiClient.js`, carrying a
+Every failure arrives as an `ApiError` from `src/lib/apiClient.ts`, carrying a
 status, a stable code, a client safe message and any field level detail. Even a
 network failure becomes one, with status `0` and code `NETWORK_ERROR`, so a page
 never has to distinguish a transport failure from an API failure.
