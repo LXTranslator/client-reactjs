@@ -17,7 +17,7 @@ change, so no code, dependency or version changes here.
 
 | # | Title | Branch | PR |
 |---|---|---|---|
-| 1 | Name the server `server-axum` | `docs/server-axum` | |
+| 1 | Name the server `server-axum` | `docs/server-axum` | #52 |
 
 It merges after the owner renames the server repository and the server's chain has merged.
 

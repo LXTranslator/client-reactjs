@@ -10,7 +10,6 @@ updated: 2026-12-23
 ## In Flight
 
 - Release 0.18.1: merged. The owner still has to create the tag `v0.18.1` on `12b139d`.
-- `docs/server-axum` waits for the owner to rename the server repository. See [[2026-12-23-server-name]].
 
 ## Undecided
 
