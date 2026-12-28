@@ -24,4 +24,4 @@ Checked on 2026-12-23: the type check is clean and all 309 tests in 19 files pas
 
 ## Last Change
 
-[[2026-12-23-code-structure]]
+[[2026-12-23-server-name]]

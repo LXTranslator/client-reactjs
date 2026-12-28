@@ -43,7 +43,7 @@ Only values that are already public:
 
 ## If a secret is needed
 
-It needs a server. Add an endpoint to `server-expressjs` that holds the
+It needs a server. Add an endpoint to `server-axum` that holds the
 credential and performs the call, and have the client call that endpoint. There
 is no client side workaround, and obfuscation is not one.
 

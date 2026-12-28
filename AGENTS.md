@@ -9,7 +9,7 @@ updated: 2026-12-23
 
 Written for AI agents. React single page application for LXTranslator, a translation management application. It
 holds no server logic: it calls the API of a separate repository,
-`LXTranslator/server-expressjs`, over HTTP.
+`LXTranslator/server-axum`, over HTTP.
 
 Node.js 20 or newer, strict TypeScript, React 19, React Router 8, Vite 8, Vitest with
 Testing Library. Served by nginx from a multi stage image.

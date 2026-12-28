@@ -5,7 +5,7 @@ upload JSON locale files, watch them being translated, correct anything the mode
 wrong, and download the finished locale files with change tracking built in.
 
 It is a browser application and nothing more. Every rule about who may see what is
-enforced by the backend, `LXTranslator/server-expressjs`; this client renders what that
+enforced by the backend, `LXTranslator/server-axum`; this client renders what that
 server allows and never makes an authorization decision of its own.
 
 ## Who it is for

@@ -38,7 +38,7 @@ npm run build      # type check, then the production bundle into dist/
 ```
 
 The dev server proxies `/api` to `http://localhost:4000`, so run the
-[`server-expressjs`](https://github.com/LXTranslator/server-expressjs) backend alongside
+[`server-axum`](https://github.com/LXTranslator/server-axum) backend alongside
 it. The backend needs no configuration of its own.
 
 ## Documentation
